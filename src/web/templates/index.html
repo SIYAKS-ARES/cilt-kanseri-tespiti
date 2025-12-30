@@ -1,0 +1,266 @@
+{% extends "base.html" %}
+
+{% block title %}Cilt Kanseri Tespit Sistemi - Ana Sayfa{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<div class="hero-section bg-gradient-primary text-white py-5 mb-5">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">
+                    <i class="fas fa-microscope text-warning"></i> Cilt Kanseri Tespit Sistemi
+                </h1>
+                <h2 class="h3 mb-4">Yapay Zeka Destekli Dermatoskopik Analiz</h2>
+                <p class="lead mb-4">
+                    Dermatoskopik görüntülerde benign ve melanoma sınıflandırması yapan derin öğrenme tabanlı karar destek sistemi.
+                </p>
+                <div class="d-grid gap-2 d-md-flex">
+                    <a href="{{ url_for('analyze_page') }}" class="btn btn-warning btn-lg px-4 me-md-2">
+                        <i class="fas fa-stethoscope"></i> Analizi Başlat
+                    </a>
+                    <button class="btn btn-outline-light btn-lg px-4" data-bs-toggle="modal" data-bs-target="#infoModal">
+                        <i class="fas fa-info-circle"></i> Nasıl Çalışır?
+                    </button>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <div class="card bg-white bg-opacity-10 border-0">
+                    <div class="card-body p-4">
+                        <h5 class="card-title text-warning">Sistem Özellikleri</h5>
+                        <div class="row text-center">
+                            <div class="col-6 col-md-3 mb-3">
+                                <i class="fas fa-brain fa-2x text-info mb-2"></i>
+                                <div class="small">AI Powered</div>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3">
+                                <i class="fas fa-language fa-2x text-success mb-2"></i>
+                                <div class="small">RAG-REGEX</div>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3">
+                                <i class="fas fa-bolt fa-2x text-warning mb-2"></i>
+                                <div class="small">Hızlı</div>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3">
+                                <i class="fas fa-shield-alt fa-2x text-danger mb-2"></i>
+                                <div class="small">Güvenli</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto text-center mb-5">
+            <h2 class="display-6 mb-4">Sistem Özellikleri</h2>
+            <p class="lead text-muted">
+                Gelişmiş AI teknolojileri kullanarak işaret dili transkripsiyonlarını anlamlı metne çeviren akıllı sistem.
+            </p>
+        </div>
+    </div>
+    
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+            <div class="feature-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-primary bg-opacity-10 rounded-circle p-3 mb-3 mx-auto" style="width: 80px; height: 80px;">
+                        <i class="fas fa-robot fa-2x text-primary"></i>
+                    </div>
+                        <h5 class="card-title">Model Entegrasyonu</h5>
+                        <p class="card-text text-muted">
+                        PyTorch tabanlı ResNet/EfficientNet sınıflandırma modeli.
+                        </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+            <div class="feature-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-success bg-opacity-10 rounded-circle p-3 mb-3 mx-auto" style="width: 80px; height: 80px;">
+                        <i class="fas fa-filter fa-2x text-success"></i>
+                    </div>
+                        <h5 class="card-title">Ön İşleme</h5>
+                        <p class="card-text text-muted">
+                        Görüntü normalizasyonu ve yeniden boyutlandırma (224x224, ImageNet istatistikleri).
+                        </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+            <div class="feature-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-warning bg-opacity-10 rounded-circle p-3 mb-3 mx-auto" style="width: 80px; height: 80px;">
+                        <i class="fas fa-comments fa-2x text-warning"></i>
+                    </div>
+                        <h5 class="card-title">Sınıflandırma</h5>
+                        <p class="card-text text-muted">
+                        Benign ve melanoma sınıflarına güven skoru ile çıktı üretir.
+                        </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 col-lg-3">
+            <div class="feature-card card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                    <div class="feature-icon bg-info bg-opacity-10 rounded-circle p-3 mb-3 mx-auto" style="width: 80px; height: 80px;">
+                        <i class="fas fa-chart-line fa-2x text-info"></i>
+                    </div>
+                        <h5 class="card-title">Güven Skoru</h5>
+                        <p class="card-text text-muted">
+                        Tahminler için olasılık tabanlı güven skoru ve risk seviyesi.
+                        </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Statistics Section -->
+<div class="bg-light py-5 mb-5">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-lg-3 col-sm-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 text-primary fw-bold mb-0">2</h3>
+                    <p class="text-muted mb-0">Sınıf</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 text-success fw-bold mb-0">224</h3>
+                    <p class="text-muted mb-0">Giriş Boyutu</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 text-warning fw-bold mb-0">82%</h3>
+                    <p class="text-muted mb-0">Accuracy</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-sm-6 mb-4">
+                <div class="stat-item">
+                    <h3 class="display-4 text-info fw-bold mb-0">0.9233</h3>
+                    <p class="text-muted mb-0">AUC</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- How It Works -->
+<div class="container mb-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto text-center mb-5">
+            <h2 class="display-6 mb-4">Nasıl Çalışır?</h2>
+            <p class="lead text-muted">
+                Üç ana adımda ham transkripsiyonu akıcı Türkçe metine dönüştürüyoruz.
+            </p>
+        </div>
+    </div>
+    
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="process-step text-center">
+                <div class="step-number bg-primary text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                    <span class="fw-bold">1</span>
+                </div>
+                <h5>Görüntü Yükleme</h5>
+                <p class="text-muted">
+                    Dermatoskopik görüntüyü yükleyin (PNG/JPG).
+                </p>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="process-step text-center">
+                <div class="step-number bg-success text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                    <span class="fw-bold">2</span>
+                </div>
+                <h5>Ön İşleme</h5>
+                <p class="text-muted">
+                    Normalizasyon ve model girişine uygun dönüştürme uygulanır.
+                </p>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="process-step text-center">
+                <div class="step-number bg-warning text-white rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                    <span class="fw-bold">3</span>
+                </div>
+                <h5>Model Tahmini</h5>
+                <p class="text-muted">
+                    Model benign/melanoma tahminini ve güven skorunu üretir.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Info Modal -->
+<div class="modal fade" id="infoModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-info-circle text-primary"></i> Sistem Hakkında
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <h6>Teknoloji Stack:</h6>
+                <ul>
+                    <li><strong>LLM:</strong> Google Gemini 2.0 Flash</li>
+                    <li><strong>Ön İşleme:</strong> RAG-REGEX</li>
+                    <li><strong>Backend:</strong> Python Flask</li>
+                    <li><strong>Frontend:</strong> Bootstrap 5</li>
+                    <li><strong>Dil:</strong> Türk İşaret Dili (TİD)</li>
+                </ul>
+                
+                <h6 class="mt-4">Kullanım Talimatları:</h6>
+                <ol>
+                    <li>"Analizi Başlat" butonuna tıklayın</li>
+                    <li>Görüntüyü yükleyin</li>
+                    <li>Analizi başlatın</li>
+                    <li>Sonuçları ve risk seviyesini inceleyin</li>
+                </ol>
+                
+                <div class="alert alert-info mt-4">
+                    <i class="fas fa-lightbulb"></i>
+                    <strong>Not:</strong> Bu sistem tıbbi cihaz değildir; yalnızca karar destek amaçlıdır.
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                <a href="{{ url_for('analyze_page') }}" class="btn btn-primary">
+                    Analize Git
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+$(document).ready(function() {
+    // Smooth scroll for process steps
+    $('.process-step').hover(
+        function() { $(this).find('.step-number').addClass('bg-secondary'); },
+        function() { $(this).find('.step-number').removeClass('bg-secondary'); }
+    );
+});
+</script>
+{% endblock %}
+
+
