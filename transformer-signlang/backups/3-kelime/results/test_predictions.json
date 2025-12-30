@@ -1,0 +1,802 @@
+[
+    {
+        "video_id": "signer34_sample71",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample71_color.mp4",
+        "num_frames": 67,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9615138173103333,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.015354035422205925,
+            "acikmak": 0.023132186383008957,
+            "agac": 0.9615138173103333
+        }
+    },
+    {
+        "video_id": "signer34_sample126",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample126_color.mp4",
+        "num_frames": 53,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.8071874380111694,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.8071874380111694,
+            "acikmak": 0.08860486000776291,
+            "agac": 0.10420772433280945
+        }
+    },
+    {
+        "video_id": "signer34_sample291",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample291_color.mp4",
+        "num_frames": 61,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9556310772895813,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.007195939775556326,
+            "acikmak": 0.9556310772895813,
+            "agac": 0.03717299550771713
+        }
+    },
+    {
+        "video_id": "signer34_sample402",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample402_color.mp4",
+        "num_frames": 59,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9478444457054138,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.006526322104036808,
+            "acikmak": 0.9478444457054138,
+            "agac": 0.04562929645180702
+        }
+    },
+    {
+        "video_id": "signer34_sample405",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample405_color.mp4",
+        "num_frames": 59,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.7418030500411987,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.7418030500411987,
+            "acikmak": 0.1194210946559906,
+            "agac": 0.13877582550048828
+        }
+    },
+    {
+        "video_id": "signer34_sample412",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample412_color.mp4",
+        "num_frames": 57,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.7465204000473022,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.7465204000473022,
+            "acikmak": 0.14510394632816315,
+            "agac": 0.10837563872337341
+        }
+    },
+    {
+        "video_id": "signer34_sample509",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample509_color.mp4",
+        "num_frames": 56,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9933739900588989,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.003369678743183613,
+            "acikmak": 0.003256420837715268,
+            "agac": 0.9933739900588989
+        }
+    },
+    {
+        "video_id": "signer34_sample601",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample601_color.mp4",
+        "num_frames": 60,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9517641067504883,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.007509017363190651,
+            "acikmak": 0.9517641067504883,
+            "agac": 0.04072686284780502
+        }
+    },
+    {
+        "video_id": "signer34_sample618",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer34_sample618_color.mp4",
+        "num_frames": 67,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9655671715736389,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.012739374302327633,
+            "acikmak": 0.02169346623122692,
+            "agac": 0.9655671715736389
+        }
+    },
+    {
+        "video_id": "signer6_sample8",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample8_color.mp4",
+        "num_frames": 76,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.998619556427002,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0005473262281157076,
+            "acikmak": 0.0008330639684572816,
+            "agac": 0.998619556427002
+        }
+    },
+    {
+        "video_id": "signer6_sample11",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample11_color.mp4",
+        "num_frames": 57,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.5031455159187317,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.007272136863321066,
+            "acikmak": 0.5031455159187317,
+            "agac": 0.489582359790802
+        }
+    },
+    {
+        "video_id": "signer6_sample31",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample31_color.mp4",
+        "num_frames": 69,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.8838214874267578,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0032115827780216932,
+            "acikmak": 0.8838214874267578,
+            "agac": 0.11296694725751877
+        }
+    },
+    {
+        "video_id": "signer6_sample42",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample42_color.mp4",
+        "num_frames": 75,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9986681938171387,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.00035418354673311114,
+            "acikmak": 0.0009776109363883734,
+            "agac": 0.9986681938171387
+        }
+    },
+    {
+        "video_id": "signer6_sample108",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample108_color.mp4",
+        "num_frames": 50,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9610952138900757,
+        "is_correct": false,
+        "probabilities": {
+            "acele": 0.01896817237138748,
+            "acikmak": 0.019936613738536835,
+            "agac": 0.9610952138900757
+        }
+    },
+    {
+        "video_id": "signer6_sample139",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample139_color.mp4",
+        "num_frames": 58,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9993023872375488,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0001561115204822272,
+            "acikmak": 0.0005415547639131546,
+            "agac": 0.9993023872375488
+        }
+    },
+    {
+        "video_id": "signer6_sample162",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample162_color.mp4",
+        "num_frames": 45,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9645373225212097,
+        "is_correct": false,
+        "probabilities": {
+            "acele": 0.015126326121389866,
+            "acikmak": 0.020336413756012917,
+            "agac": 0.9645373225212097
+        }
+    },
+    {
+        "video_id": "signer6_sample521",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample521_color.mp4",
+        "num_frames": 45,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.6184289455413818,
+        "is_correct": false,
+        "probabilities": {
+            "acele": 0.1688467115163803,
+            "acikmak": 0.21272437274456024,
+            "agac": 0.6184289455413818
+        }
+    },
+    {
+        "video_id": "signer6_sample644",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer6_sample644_color.mp4",
+        "num_frames": 62,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.7177377939224243,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0067495666444301605,
+            "acikmak": 0.7177377939224243,
+            "agac": 0.2755126357078552
+        }
+    },
+    {
+        "video_id": "signer39_sample1",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample1_color.mp4",
+        "num_frames": 64,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.805272102355957,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.06213555112481117,
+            "acikmak": 0.1325923353433609,
+            "agac": 0.805272102355957
+        }
+    },
+    {
+        "video_id": "signer39_sample12",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample12_color.mp4",
+        "num_frames": 76,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.977056086063385,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.005073342006653547,
+            "acikmak": 0.977056086063385,
+            "agac": 0.017870550975203514
+        }
+    },
+    {
+        "video_id": "signer39_sample145",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample145_color.mp4",
+        "num_frames": 50,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.6746248602867126,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.6746248602867126,
+            "acikmak": 0.1894279420375824,
+            "agac": 0.13594719767570496
+        }
+    },
+    {
+        "video_id": "signer39_sample183",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample183_color.mp4",
+        "num_frames": 64,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.6864762902259827,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0456596203148365,
+            "acikmak": 0.26786407828330994,
+            "agac": 0.6864762902259827
+        }
+    },
+    {
+        "video_id": "signer39_sample246",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample246_color.mp4",
+        "num_frames": 58,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.6800394654273987,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.6800394654273987,
+            "acikmak": 0.2579834461212158,
+            "agac": 0.06197704002261162
+        }
+    },
+    {
+        "video_id": "signer39_sample279",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample279_color.mp4",
+        "num_frames": 68,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.6879749298095703,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.07633573561906815,
+            "acikmak": 0.23568932712078094,
+            "agac": 0.6879749298095703
+        }
+    },
+    {
+        "video_id": "signer39_sample300",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample300_color.mp4",
+        "num_frames": 73,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.977011501789093,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.004937805235385895,
+            "acikmak": 0.977011501789093,
+            "agac": 0.018050743266940117
+        }
+    },
+    {
+        "video_id": "signer39_sample421",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample421_color.mp4",
+        "num_frames": 76,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.979206919670105,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.004357587080448866,
+            "acikmak": 0.979206919670105,
+            "agac": 0.01643550768494606
+        }
+    },
+    {
+        "video_id": "signer39_sample504",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer39_sample504_color.mp4",
+        "num_frames": 54,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.5979648232460022,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.5979648232460022,
+            "acikmak": 0.19887985289096832,
+            "agac": 0.20315538346767426
+        }
+    },
+    {
+        "video_id": "signer14_sample34",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer14_sample34_color.mp4",
+        "num_frames": 64,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9217664003372192,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.007903026416897774,
+            "acikmak": 0.07033059000968933,
+            "agac": 0.9217664003372192
+        }
+    },
+    {
+        "video_id": "signer14_sample46",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer14_sample46_color.mp4",
+        "num_frames": 76,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9247211813926697,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.008782249875366688,
+            "acikmak": 0.0664966031908989,
+            "agac": 0.9247211813926697
+        }
+    },
+    {
+        "video_id": "signer14_sample125",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer14_sample125_color.mp4",
+        "num_frames": 65,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.7726744413375854,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0031955207232385874,
+            "acikmak": 0.7726744413375854,
+            "agac": 0.22413001954555511
+        }
+    },
+    {
+        "video_id": "signer14_sample259",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer14_sample259_color.mp4",
+        "num_frames": 58,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.8150673508644104,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.002944605890661478,
+            "acikmak": 0.8150673508644104,
+            "agac": 0.18198806047439575
+        }
+    },
+    {
+        "video_id": "signer14_sample276",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer14_sample276_color.mp4",
+        "num_frames": 68,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.8436983227729797,
+        "is_correct": false,
+        "probabilities": {
+            "acele": 0.13390761613845825,
+            "acikmak": 0.02239406108856201,
+            "agac": 0.8436983227729797
+        }
+    },
+    {
+        "video_id": "signer14_sample425",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer14_sample425_color.mp4",
+        "num_frames": 66,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.8238243460655212,
+        "is_correct": false,
+        "probabilities": {
+            "acele": 0.1573217362165451,
+            "acikmak": 0.018853871151804924,
+            "agac": 0.8238243460655212
+        }
+    },
+    {
+        "video_id": "signer27_sample72",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample72_color.mp4",
+        "num_frames": 79,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.8950009942054749,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.008859500288963318,
+            "acikmak": 0.8950009942054749,
+            "agac": 0.09613946080207825
+        }
+    },
+    {
+        "video_id": "signer27_sample164",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample164_color.mp4",
+        "num_frames": 74,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9898389577865601,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0016329966019839048,
+            "acikmak": 0.008528080768883228,
+            "agac": 0.9898389577865601
+        }
+    },
+    {
+        "video_id": "signer27_sample218",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample218_color.mp4",
+        "num_frames": 66,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.45852917432785034,
+        "is_correct": false,
+        "probabilities": {
+            "acele": 0.27402961254119873,
+            "acikmak": 0.2674412131309509,
+            "agac": 0.45852917432785034
+        }
+    },
+    {
+        "video_id": "signer27_sample247",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample247_color.mp4",
+        "num_frames": 79,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9774337410926819,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.004545122385025024,
+            "acikmak": 0.01802106946706772,
+            "agac": 0.9774337410926819
+        }
+    },
+    {
+        "video_id": "signer27_sample330",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample330_color.mp4",
+        "num_frames": 77,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9035143852233887,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.006666860543191433,
+            "acikmak": 0.9035143852233887,
+            "agac": 0.0898187905550003
+        }
+    },
+    {
+        "video_id": "signer27_sample432",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample432_color.mp4",
+        "num_frames": 67,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9256783127784729,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0057364571839571,
+            "acikmak": 0.9256783127784729,
+            "agac": 0.06858523935079575
+        }
+    },
+    {
+        "video_id": "signer27_sample481",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample481_color.mp4",
+        "num_frames": 65,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.3944370150566101,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.3944370150566101,
+            "acikmak": 0.33323752880096436,
+            "agac": 0.27232545614242554
+        }
+    },
+    {
+        "video_id": "signer27_sample629",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer27_sample629_color.mp4",
+        "num_frames": 77,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9852526783943176,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.00276451394893229,
+            "acikmak": 0.011982676573097706,
+            "agac": 0.9852526783943176
+        }
+    },
+    {
+        "video_id": "signer30_sample32",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample32_color.mp4",
+        "num_frames": 58,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9499921202659607,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.018359912559390068,
+            "acikmak": 0.9499921202659607,
+            "agac": 0.031648021191358566
+        }
+    },
+    {
+        "video_id": "signer30_sample127",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample127_color.mp4",
+        "num_frames": 55,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.7337279915809631,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.7337279915809631,
+            "acikmak": 0.2350940853357315,
+            "agac": 0.031177936121821404
+        }
+    },
+    {
+        "video_id": "signer30_sample237",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample237_color.mp4",
+        "num_frames": 54,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.8015170693397522,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.8015170693397522,
+            "acikmak": 0.16666580736637115,
+            "agac": 0.031817059963941574
+        }
+    },
+    {
+        "video_id": "signer30_sample295",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample295_color.mp4",
+        "num_frames": 67,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9887240529060364,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.002794623142108321,
+            "acikmak": 0.008481336757540703,
+            "agac": 0.9887240529060364
+        }
+    },
+    {
+        "video_id": "signer30_sample338",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample338_color.mp4",
+        "num_frames": 55,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9949404001235962,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.00178070820402354,
+            "acikmak": 0.003278883406892419,
+            "agac": 0.9949404001235962
+        }
+    },
+    {
+        "video_id": "signer30_sample547",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample547_color.mp4",
+        "num_frames": 55,
+        "true_class_id": 1,
+        "true_class_name": "acele",
+        "pred_class_id": 1,
+        "pred_class_name": "acele",
+        "confidence": 0.9486267566680908,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.9486267566680908,
+            "acikmak": 0.025902362540364265,
+            "agac": 0.02547086402773857
+        }
+    },
+    {
+        "video_id": "signer30_sample551",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample551_color.mp4",
+        "num_frames": 44,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9582975506782532,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.01622040383517742,
+            "acikmak": 0.9582975506782532,
+            "agac": 0.02548200450837612
+        }
+    },
+    {
+        "video_id": "signer30_sample607",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample607_color.mp4",
+        "num_frames": 69,
+        "true_class_id": 5,
+        "true_class_name": "agac",
+        "pred_class_id": 5,
+        "pred_class_name": "agac",
+        "confidence": 0.9947046637535095,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.0008820153307169676,
+            "acikmak": 0.0044133225455880165,
+            "agac": 0.9947046637535095
+        }
+    },
+    {
+        "video_id": "signer30_sample651",
+        "video_path": "../Data/Test Data & Valid, Labels/test/signer30_sample651_color.mp4",
+        "num_frames": 57,
+        "true_class_id": 2,
+        "true_class_name": "acikmak",
+        "pred_class_id": 2,
+        "pred_class_name": "acikmak",
+        "confidence": 0.9562641382217407,
+        "is_correct": true,
+        "probabilities": {
+            "acele": 0.017019115388393402,
+            "acikmak": 0.9562641382217407,
+            "agac": 0.0267168115824461
+        }
+    }
+]
