@@ -1,0 +1,54 @@
+# Cilt Kanseri Tespit Sistemi - Varsayılan Yapılandırma
+
+# Model Ayarları
+model:
+  path: models/trained/classic/best_model_fold_1.pth
+  device: auto  # auto, cpu, cuda, mps
+  confidence_threshold: 0.5
+  input_size: [224, 224]
+
+# API Ayarları
+api:
+  host: 0.0.0.0
+  port: 5005
+  debug: false
+  max_content_length: 10485760  # 10 MB
+
+# Dosya Yükleme
+uploads:
+  folder: uploads
+  allowed_extensions: [".png", ".jpg", ".jpeg"]
+  auto_cleanup_hours: 24
+
+# LLM Ayarları
+llm:
+  default_provider: gemini  # gemini, openai, claude
+  temperature: 0.2
+  max_tokens: 2000
+  
+  providers:
+    openai:
+      model: gpt-4o
+      api_key: ${OPENAI_API_KEY}
+    
+    anthropic:
+      model: claude-sonnet-4-20250514
+      api_key: ${ANTHROPIC_API_KEY}
+    
+    gemini:
+      model: gemini-2.0-flash-exp
+      api_key: ${GEMINI_API_KEY}
+
+# Logging
+logging:
+  level: INFO
+  file: logs/app.log
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+# Güvenlik
+security:
+  secret_key: ${SECRET_KEY}
+  rate_limit:
+    upload: 100  # requests per hour
+    analyze: 50  # requests per hour
+

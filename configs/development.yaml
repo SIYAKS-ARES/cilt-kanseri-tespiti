@@ -1,0 +1,20 @@
+# Geliştirme Ortamı Yapılandırması
+
+# Model Ayarları
+model:
+  path: models/trained/classic/best_model_fold_1.pth
+  device: auto
+  confidence_threshold: 0.5
+
+# API Ayarları
+api:
+  host: 127.0.0.1
+  port: 5005
+  debug: true  # Geliştirme için debug açık
+
+# Logging
+logging:
+  level: DEBUG  # Geliştirme için daha detaylı log
+
+# Diğer ayarlar default.yaml'dan devralınır
+
