@@ -1,0 +1,107 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║          CİLT KANSERİ TESPİT SİSTEMİ - YENİ PROJE YAPISI                     ║
+║                    Akademik ve Sektör Standartlarına Uygun                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📦 cilt-kanseri-tespiti/
+│
+├── 📄 README.md                    # Ana proje açıklaması
+├── 📄 LICENSE
+├── 📄 requirements.txt
+├── 📄 setup.py
+├── 📄 pyproject.toml
+│
+├── 📦 src/                         # ANA KAYNAK KOD
+│   ├── core/                       # Çekirdek modüller
+│   │   ├── model_handler.py
+│   │   ├── preprocessor.py
+│   │   └── config.py
+│   │
+│   ├── api/                        # Flask API
+│   │   ├── app.py
+│   │   ├── routes/
+│   │   └── middleware/
+│   │
+│   ├── llm/                        # LLM entegrasyonu
+│   │   ├── services.py
+│   │   ├── prompts.py
+│   │   └── knowledge_base.py
+│   │
+│   ├── utils/                      # Yardımcı fonksiyonlar
+│   │   ├── file_utils.py
+│   │   ├── image_utils.py
+│   │   └── validators.py
+│   │
+│   └── web/                        # Web arayüzü
+│       ├── static/
+│       └── templates/
+│
+├── 🤖 models/                      # MODEL DOSYALARI (gitignore)
+│   ├── trained/
+│   │   ├── classic/
+│   │   └── sc/
+│   └── checkpoints/
+│
+├── 📊 data/                         # VERİ DOSYALARI
+│   ├── raw/
+│   ├── processed/
+│   └── external/
+│
+├── 🔬 experiments/                 # DENEYLER
+│   ├── notebooks/
+│   ├── scripts/
+│   └── results/
+│
+├── 🧪 tests/                        # TESTLER
+│   ├── unit/
+│   ├── integration/
+│   └── fixtures/
+│
+├── 📚 docs/                         # DOKÜMANTASYON
+│   ├── user_guide/
+│   ├── technical/
+│   ├── research/
+│   └── project/
+│
+├── 📖 literature/                  # LİTERATÜR
+│   ├── papers/
+│   ├── bibliography/
+│   └── notes/
+│
+├── ⚙️ configs/                      # YAPILANDIRMA
+│   └── model_configs/
+│
+├── 🔧 scripts/                      # YARDIMCI SCRIPTLER
+│
+├── 📝 logs/                         # LOGLAR (gitignore)
+│
+├── 📤 outputs/                      # ÇIKTILAR (gitignore)
+│
+└── 📦 archive/                      # ARŞİV
+    ├── old_code/
+    └── unrelated_projects/
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          MİGRASYON PLANI                                      ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Faz 1: Temel Yapı Oluşturma          [1-2 saat]
+Faz 2: Dosya Taşıma                  [2-3 saat]
+Faz 3: Yapılandırma                  [1 saat]
+Faz 4: Dokümantasyon Güncelleme      [1-2 saat]
+Faz 5: Test ve Doğrulama             [1 saat]
+───────────────────────────────────────────────────────────────────────────────
+TOPLAM: 6-8 saat
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          AVANTAJLAR                                          ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✅ Akademik standartlara uygun
+✅ Sektör standartlarına uygun
+✅ Bakımı kolay
+✅ Ölçeklenebilir
+✅ Yeni geliştiriciler için anlaşılır
+✅ Git yönetimi optimize
+✅ Production-ready
+
