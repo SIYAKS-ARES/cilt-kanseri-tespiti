@@ -1,0 +1,50 @@
+# Skin Cancer Intuitor - Local Development Requirements
+# Python 3.10
+# Conda environment: intuitor
+
+# Deep Learning Core
+torch==2.1.0
+torchvision==0.16.0
+torchaudio==2.1.0
+
+# Vision Transformers & Models
+timm==0.9.12
+transformers==4.35.0
+
+# Data Processing & Augmentation
+albumentations==1.3.1
+opencv-python==4.8.1.78
+pillow==10.1.0
+pydicom==2.4.3
+
+# Scientific Computing
+numpy==1.24.3
+pandas==2.1.3
+scikit-learn==1.3.2
+scipy==1.11.4
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Progress & Logging
+tqdm==4.66.1
+wandb==0.16.0
+
+# Medical Imaging Specific
+monai==1.3.0
+SimpleITK==2.3.1
+
+# Calibration & Fairness
+netcal==1.3.5
+
+# Jupyter & Development
+jupyter==1.0.0
+ipykernel==6.27.1
+ipywidgets==8.1.1
+
+# Utilities
+pyyaml==6.0.1
+einops==0.7.0
+
