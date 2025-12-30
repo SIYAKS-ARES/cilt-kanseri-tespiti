@@ -1,0 +1,35 @@
+# Core Framework
+Flask>=3.0.0
+python-dotenv>=1.0.1
+Werkzeug>=3.0.0
+
+# Deep Learning - PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# LLM Services
+openai>=1.35.0
+anthropic>=0.34.0
+google-generativeai>=0.8.2
+
+# Utilities
+python-dateutil>=2.8.0
+# Platform-specific: file type detection
+python-magic>=0.4.27; sys_platform != "win32"  # macOS/Linux
+python-magic-bin>=0.4.14; sys_platform == "win32"  # Windows
+
+# Optional: Production Server
+gunicorn>=21.0.0
+
+# Optional: Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Optional: Monitoring
+psutil>=5.9.0  # System monitoring
+
