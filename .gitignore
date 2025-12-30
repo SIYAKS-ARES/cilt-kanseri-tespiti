@@ -179,3 +179,60 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+/nexus
+.DS_Store
+
+# Project-specific ignores
+# Model files (large binary files)
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.pt
+*.pkl
+*.joblib
+
+# Data directories (raw and processed data)
+data/
+data/raw/
+data/processed/
+data/external/
+
+# Model directories
+models/
+models/checkpoints/
+models/trained/
+archive/old_models/
+
+# Upload directories (user uploads)
+uploads/
+*/uploads/
+cilt-kanseri-tespit-sistemi/uploads/
+
+# Output directories (generated outputs)
+outputs/
+outputs/predictions/
+outputs/reports/
+outputs/visualizations/
+experiments/results/
+
+# Archive directory (old code and models)
+archive/
+
+# Media files (audio, large images)
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.wav
+
+# Large image files (if not needed in repo)
+# Uncomment if you want to ignore all images:
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.bmp
+# *.tiff
