@@ -1,0 +1,158 @@
+KAGGLE PROJESİ - KLASÖR YAPISI ANALİZİ
+============================================================
+Ana Dizin: /kaggle/input
+============================================================
+
+└── 📁 input/
+    ├── 📁 all-isic-data-20240629/
+    │   ├── 📁 images/
+    │   │   ├── 📄 ISIC_0000000.jpg (0.05 MB)
+    │   │   ├── 📄 ISIC_0000001.jpg (0.04 MB)
+    │   │   ├── 📄 ISIC_0000002.jpg (0.06 MB)
+    │   │   ├── 📄 ISIC_0000003.jpg (0.04 MB)
+    │   │   ├── 📄 ISIC_0000004.jpg (0.05 MB)
+    │   │   └── ... ve 81717 dosya daha
+    │   ├── 📁 licenses/
+    │   │   ├── 📄 CC-0.txt
+    │   │   ├── 📄 CC-BY-NC.txt (0.02 MB)
+    │   │   └── 📄 CC-BY.txt (0.02 MB)
+    │   ├── 📄 attribution.txt
+    │   ├── 📄 image.hdf5 (37311.6 MB)
+    │   ├── 📄 image_256sq.hdf5 (3710.5 MB)
+    │   └── 📄 metadata.csv (15.14 MB)
+    ├── 📁 cilt-kanseri-egitim/
+    │   └── 📄 train-isic-id.csv (1.01 MB)
+    ├── 📁 isic-2019-skin-lesion-images-for-classification/
+    │   ├── 📁 AK/
+    │   │   ├── 📄 ISIC_0024468.jpg (0.28 MB)
+    │   │   ├── 📄 ISIC_0024470.jpg (0.26 MB)
+    │   │   ├── 📄 ISIC_0024511.jpg (0.21 MB)
+    │   │   ├── 📄 ISIC_0024646.jpg (0.22 MB)
+    │   │   ├── 📄 ISIC_0024654.jpg (0.27 MB)
+    │   │   └── ... ve 862 dosya daha
+    │   ├── 📁 BCC/
+    │   │   ├── 📄 ISIC_0024331.jpg (0.22 MB)
+    │   │   ├── 📄 ISIC_0024332.jpg (0.23 MB)
+    │   │   ├── 📄 ISIC_0024345.jpg (0.22 MB)
+    │   │   ├── 📄 ISIC_0024360.jpg (0.28 MB)
+    │   │   ├── 📄 ISIC_0024403.jpg (0.28 MB)
+    │   │   └── ... ve 3318 dosya daha
+    │   ├── 📁 BKL/
+    │   │   ├── 📄 ISIC_0010491.jpg (0.06 MB)
+    │   │   ├── 📄 ISIC_0012086_downsampled.jpg (0.21 MB)
+    │   │   ├── 📄 ISIC_0012090_downsampled.jpg (0.2 MB)
+    │   │   ├── 📄 ISIC_0012103_downsampled.jpg (0.21 MB)
+    │   │   ├── 📄 ISIC_0012117_downsampled.jpg (0.21 MB)
+    │   │   └── ... ve 2619 dosya daha
+    │   ├── 📁 DF/
+    │   │   ├── 📄 ISIC_0024318.jpg (0.28 MB)
+    │   │   ├── 📄 ISIC_0024330.jpg (0.23 MB)
+    │   │   ├── 📄 ISIC_0024386.jpg (0.34 MB)
+    │   │   ├── 📄 ISIC_0024396.jpg (0.29 MB)
+    │   │   ├── 📄 ISIC_0024553.jpg (0.35 MB)
+    │   │   └── ... ve 234 dosya daha
+    │   ├── 📁 MEL/
+    │   │   ├── 📄 ISIC_0000002.jpg (0.06 MB)
+    │   │   ├── 📄 ISIC_0000004.jpg (0.05 MB)
+    │   │   ├── 📄 ISIC_0000013.jpg (0.03 MB)
+    │   │   ├── 📄 ISIC_0000022_downsampled.jpg (0.19 MB)
+    │   │   ├── 📄 ISIC_0000026_downsampled.jpg (0.14 MB)
+    │   │   └── ... ve 4517 dosya daha
+    │   ├── 📁 NV/
+    │   │   ├── 📄 ISIC_0000000.jpg (0.05 MB)
+    │   │   ├── 📄 ISIC_0000001.jpg (0.04 MB)
+    │   │   ├── 📄 ISIC_0000003.jpg (0.04 MB)
+    │   │   ├── 📄 ISIC_0000006.jpg (0.06 MB)
+    │   │   ├── 📄 ISIC_0000007.jpg (0.05 MB)
+    │   │   └── ... ve 12870 dosya daha
+    │   ├── 📁 SCC/
+    │   │   ├── 📄 ISIC_0024329.jpg (0.2 MB)
+    │   │   ├── 📄 ISIC_0024372.jpg (0.25 MB)
+    │   │   ├── 📄 ISIC_0024418.jpg (0.2 MB)
+    │   │   ├── 📄 ISIC_0024450.jpg (0.27 MB)
+    │   │   ├── 📄 ISIC_0024463.jpg (0.22 MB)
+    │   │   └── ... ve 623 dosya daha
+    │   ├── 📁 VASC/
+    │   │   ├── 📄 ISIC_0024370.jpg (0.3 MB)
+    │   │   ├── 📄 ISIC_0024375.jpg (0.29 MB)
+    │   │   ├── 📄 ISIC_0024402.jpg (0.23 MB)
+    │   │   ├── 📄 ISIC_0024475.jpg (0.33 MB)
+    │   │   ├── 📄 ISIC_0024662.jpg (0.32 MB)
+    │   │   └── ... ve 248 dosya daha
+    │   ├── 📄 ISIC_2019_Training_GroundTruth.csv (1.23 MB)
+    │   └── 📄 ISIC_2019_Training_Metadata.csv (1.16 MB)
+    ├── 📁 isic-challenge-dataset-2020/
+    │   └── 📁 ISIC_2020_Dataset/
+    │       ├── 📁 test/
+    │       │   ├── 📄 ATTRIBUTION.txt
+    │       │   ├── 📄 ISIC_0052060.jpg (2.0 MB)
+    │       │   ├── 📄 ISIC_0052349.jpg (1.11 MB)
+    │       │   ├── 📄 ISIC_0058510.jpg (1.1 MB)
+    │       │   ├── 📄 ISIC_0073313.jpg (1.13 MB)
+    │       │   └── ... ve 10979 dosya daha
+    │       ├── 📁 train/
+    │       │   ├── 📄 ISIC_0015719.jpg (1.82 MB)
+    │       │   ├── 📄 ISIC_0052212.jpg (0.13 MB)
+    │       │   ├── 📄 ISIC_0068279.jpg (0.21 MB)
+    │       │   ├── 📄 ISIC_0074268.jpg (1.57 MB)
+    │       │   ├── 📄 ISIC_0074311.jpg (1.19 MB)
+    │       │   └── ... ve 33121 dosya daha
+    │       ├── 📄 ISIC_2020_Test_Metadata.csv (0.45 MB)
+    │       └── 📄 ISIC_2020_Train_Metadata.csv (2.28 MB)
+    ├── 📁 skin-cancer-isic-2019-2020-malignant-or-benign/
+    │   └── 📁 skin_dataset_resized/
+    │       ├── 📁 test_set/
+    │       ├── 📁 train_set/
+    │       └── 📁 val_set/
+    ├── 📁 skin-cancer-mnist-ham10000/
+    │   ├── 📁 HAM10000_images_part_1/
+    │   │   ├── 📄 ISIC_0024306.jpg (0.27 MB)
+    │   │   ├── 📄 ISIC_0024307.jpg (0.26 MB)
+    │   │   ├── 📄 ISIC_0024308.jpg (0.28 MB)
+    │   │   ├── 📄 ISIC_0024309.jpg (0.27 MB)
+    │   │   ├── 📄 ISIC_0024310.jpg (0.36 MB)
+    │   │   └── ... ve 4995 dosya daha
+    │   ├── 📁 HAM10000_images_part_2/
+    │   │   ├── 📄 ISIC_0029306.jpg (0.22 MB)
+    │   │   ├── 📄 ISIC_0029307.jpg (0.26 MB)
+    │   │   ├── 📄 ISIC_0029308.jpg (0.28 MB)
+    │   │   ├── 📄 ISIC_0029309.jpg (0.14 MB)
+    │   │   ├── 📄 ISIC_0029310.jpg (0.28 MB)
+    │   │   └── ... ve 5010 dosya daha
+    │   ├── 📁 ham10000_images_part_1/
+    │   │   ├── 📄 ISIC_0024306.jpg (0.27 MB)
+    │   │   ├── 📄 ISIC_0024307.jpg (0.26 MB)
+    │   │   ├── 📄 ISIC_0024308.jpg (0.28 MB)
+    │   │   ├── 📄 ISIC_0024309.jpg (0.27 MB)
+    │   │   ├── 📄 ISIC_0024310.jpg (0.36 MB)
+    │   │   └── ... ve 4995 dosya daha
+    │   ├── 📁 ham10000_images_part_2/
+    │   │   ├── 📄 ISIC_0029306.jpg (0.22 MB)
+    │   │   ├── 📄 ISIC_0029307.jpg (0.26 MB)
+    │   │   ├── 📄 ISIC_0029308.jpg (0.28 MB)
+    │   │   ├── 📄 ISIC_0029309.jpg (0.14 MB)
+    │   │   ├── 📄 ISIC_0029310.jpg (0.28 MB)
+    │   │   └── ... ve 5010 dosya daha
+    │   ├── 📄 HAM10000_metadata.csv (0.54 MB)
+    │   ├── 📄 hmnist_28_28_L.csv (29.38 MB)
+    │   ├── 📄 hmnist_28_28_RGB.csv (87.57 MB)
+    │   ├── 📄 hmnist_8_8_L.csv (2.42 MB)
+    │   └── 📄 hmnist_8_8_RGB.csv (7.18 MB)
+    ├── 📁 skin-cancer9-classesisic/
+    │   ├── 📁 Skin cancer ISIC The International Skin Imaging Collaboration/
+    │   │   ├── 📁 Test/
+    │   │   └── 📁 Train/
+    │   └── 📁 skin cancer isic the international skin imaging collaboration/
+    │       └── 📁 Skin cancer ISIC The International Skin Imaging Collaboration/
+    └── 📁 skin-lesion-analysis-toward-melanoma-detection/
+        └── 📁 skin-lesions/
+            ├── 📁 test/
+            ├── 📁 train/
+            └── 📁 valid/
+
+============================================================
+İSTATİSTİKLER
+============================================================
+Toplam Klasör: 73
+Toplam Dosya: 171210
+Toplam Boyut: 121.87 GB
